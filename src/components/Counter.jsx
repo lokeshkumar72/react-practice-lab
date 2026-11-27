@@ -1,20 +1,23 @@
-import useCounter from "../hooks/day-19-custom-hooks/useCounter";
+﻿import { useState } from "react";
+import "./Counter.css";
 
 function Counter() {
-  // using custom hook
-  const { count, increment, decrement, reset } = useCounter(0);
+  const [count, setCount] = useState(0);
 
   return (
-    <div style={{ padding: "20px" }}>
-      <h2>Counter Using Custom Hook</h2>
+    <div>
+      <h2>React Counter Practice</h2>
+      <h3>Count: {count}</h3>
 
-      <p>Count: {count}</p>
+      <button onClick={() => setCount((prev) => prev + 1)}>
+        Increment
+      </button>
 
-      <button onClick={increment}>Increment</button>
-      <button onClick={decrement} style={{ marginLeft: "10px" }}>
+      <button onClick={() => setCount((prev) => prev - 1)}>
         Decrement
       </button>
-      <button onClick={reset} style={{ marginLeft: "10px" }}>
+
+      <button onClick={() => setCount(0)}>
         Reset
       </button>
     </div>
