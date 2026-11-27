@@ -1,11 +1,7 @@
-import Counter from "./components/Counter";
+import Day20App from "./day20-context-api/App";
 
 function App() {
-  return (
-    <div>
-      <Counter />
-    </div>
-  );
+  return <Day20App />;
 }
 
 export default App;
