@@ -1,7 +1,7 @@
-import Day20App from "./day20-context-api/App";
+import Day21App from "./day21-useReducer/App";
 
 function App() {
-  return <Day20App />;
+  return <Day21App />;
 }
 
 export default App;
