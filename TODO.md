@@ -1,4 +1,3 @@
-
 # React Practice Lab - Development Roadmap
 
 A day-wise collection of React concepts, examples, and practical coding exercises.
@@ -12,12 +11,12 @@ A day-wise collection of React concepts, examples, and practical coding exercise
 - [x] Organize practice files into day-wise folders
 - [x] Restore and verify missing practice components
 - [x] Verify production build
+- [x] Day 20 - Context API
+- [x] Day 21 - useReducer
+- [x] Day 22 - React Router
 
 ## Upcoming React Topics
 
-- [ ] Day 20 - Context API
-- [ ] Day 21 - useReducer
-- [ ] Day 22 - React Router
 - [ ] Day 23 - API Integration
 - [ ] Day 24 - Error Handling
 - [ ] Day 25 - Authentication
