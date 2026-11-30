@@ -17,7 +17,7 @@ A day-wise collection of React concepts, examples, and practical coding exercise
 
 ## Upcoming React Topics
 
-- [ ] Day 23 - API Integration
+- [x] Day 23 - API Integration
 - [ ] Day 24 - Error Handling
 - [ ] Day 25 - Authentication
 - [ ] Day 26 - Reusable Components
@@ -43,3 +43,4 @@ A day-wise collection of React concepts, examples, and practical coding exercise
 - [ ] Improve root README documentation
 - [ ] Add project demonstrations
 - [ ] Maintain consistent Git commits
+

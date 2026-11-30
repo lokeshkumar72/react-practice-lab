@@ -1,7 +1,7 @@
-import Day22App from "./day22-react-router/App";
+import Day23App from "./day23-api-integration/App";
 
 function App() {
-  return <Day22App />;
+  return <Day23App />;
 }
 
 export default App;
