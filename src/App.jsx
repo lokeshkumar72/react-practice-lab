@@ -1,7 +1,7 @@
-import Day23App from "./day23-api-integration/App";
+import Day24App from "./day24-error-handling/App";
 
 function App() {
-  return <Day23App />;
+  return <Day24App />;
 }
 
 export default App;
