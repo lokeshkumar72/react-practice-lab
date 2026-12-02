@@ -1,0 +1,171 @@
+﻿* {
+  box-sizing: border-box;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #101827, #172554, #312e81);
+  font-family: Arial, sans-serif;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 36px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.auth-card h2 {
+  margin: 0 0 8px;
+  color: #172554;
+  font-size: 28px;
+}
+
+.auth-card > p {
+  margin-bottom: 24px;
+  color: #64748b;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.auth-card input:focus {
+  border-color: #2563eb;
+}
+
+.auth-card form button,
+.navbar button {
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-card form button:hover,
+.navbar button:hover {
+  background: #1d4ed8;
+}
+
+.error-message {
+  margin: 0;
+  color: #dc2626;
+  font-size: 14px;
+}
+
+.auth-switch {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.auth-switch button {
+  border: none;
+  background: none;
+  color: #2563eb;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dashboard {
+  min-height: 100vh;
+  background: #f1f5f9;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 7%;
+  background: #172554;
+  color: white;
+}
+
+.navbar h2 {
+  margin: 0;
+}
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.navbar button {
+  background: #ef4444;
+}
+
+.navbar button:hover {
+  background: #dc2626;
+}
+
+.dashboard-content {
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.dashboard-card {
+  width: 100%;
+  max-width: 650px;
+  padding: 36px;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.dashboard-card h1 {
+  color: #172554;
+}
+
+.user-info {
+  margin-top: 28px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #eff6ff;
+}
+
+.user-info p {
+  color: #475569;
+}
+
+@media (max-width: 500px) {
+  .auth-card {
+    padding: 26px 20px;
+  }
+
+  .navbar {
+    padding: 16px 20px;
+  }
+
+  .navbar-user {
+    gap: 10px;
+    font-size: 13px;
+  }
+
+  .dashboard-card {
+    padding: 24px 18px;
+  }
+}

@@ -1,7 +1,7 @@
-import Day24App from "./day24-error-handling/App";
+﻿import Day25App from "./day25-authentication/App";
 
 function App() {
-  return <Day24App />;
+  return <Day25App />;
 }
 
 export default App;
