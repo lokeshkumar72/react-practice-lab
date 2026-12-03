@@ -1,4 +1,4 @@
-﻿# React Practice Lab - Development Roadmap
+# React Practice Lab - Development Roadmap
 
 A day-wise collection of React concepts, examples, and practical coding exercises.
 
@@ -20,7 +20,7 @@ A day-wise collection of React concepts, examples, and practical coding exercise
 - [x] Day 23 - API Integration
 - [x] Day 24 - Error Handling
 - [x] Day 25 - Authentication
-- [ ] Day 26 - Reusable Components
+- [x] Day 26 - Reusable Components
 - [ ] Day 27 - Performance Optimization
 - [ ] Day 28 - React Testing
 - [ ] Day 29 - Custom Project

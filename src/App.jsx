@@ -1,7 +1,7 @@
-﻿import Day25App from "./day25-authentication/App";
+﻿import Day26App from "./day26-reusable-components/App";
 
 function App() {
-  return <Day25App />;
+  return <Day26App />;
 }
 
 export default App;
