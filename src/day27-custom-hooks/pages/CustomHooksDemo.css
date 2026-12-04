@@ -1,0 +1,175 @@
+﻿.hooks-page {
+  min-height: 100vh;
+  padding: 40px 7%;
+  background: #f1f5f9;
+  color: #172554;
+  font-family: Arial, sans-serif;
+}
+
+.hooks-header {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.hooks-header h1 {
+  margin-bottom: 8px;
+  font-size: 32px;
+}
+
+.hooks-header p,
+.hooks-note {
+  color: #64748b;
+}
+
+.hooks-section {
+  margin-bottom: 32px;
+}
+
+.hooks-section h2 {
+  margin-bottom: 16px;
+  font-size: 21px;
+}
+
+.hooks-card {
+  padding: 24px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 5px 15px rgba(15, 23, 42, 0.05);
+}
+
+.counter-card {
+  text-align: center;
+}
+
+.counter-card h3 {
+  margin: 0 0 20px;
+  font-size: 42px;
+}
+
+.hooks-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hooks-page button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hooks-page button:hover {
+  background: #1d4ed8;
+}
+
+.hooks-page button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.hooks-page label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.hooks-page input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.hooks-page input:focus {
+  border-color: #2563eb;
+}
+
+.hooks-note {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.hooks-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.hooks-title-row h2 {
+  margin-bottom: 16px;
+}
+
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.user-card {
+  padding: 18px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #f8fafc;
+}
+
+.user-card h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.user-card p {
+  margin: 6px 0;
+  color: #64748b;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.hooks-error {
+  color: #dc2626;
+}
+
+@media (max-width: 768px) {
+  .hooks-page {
+    padding: 28px 20px;
+  }
+
+  .users-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .hooks-page {
+    padding: 24px 14px;
+  }
+
+  .hooks-header h1 {
+    font-size: 25px;
+  }
+
+  .hooks-section h2 {
+    font-size: 19px;
+  }
+
+  .hooks-card {
+    padding: 18px;
+  }
+
+  .hooks-title-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0;
+  }
+}

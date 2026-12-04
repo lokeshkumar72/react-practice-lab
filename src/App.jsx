@@ -1,7 +1,7 @@
-﻿import Day26App from "./day26-reusable-components/App";
+﻿import Day27App from "./day27-custom-hooks/App";
 
 function App() {
-  return <Day26App />;
+  return <Day27App />;
 }
 
 export default App;
