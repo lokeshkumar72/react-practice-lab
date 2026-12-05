@@ -1,7 +1,7 @@
-﻿import Day27App from "./day27-custom-hooks/App";
+﻿import Day28App from "./day28-react-testing/App";
 
 function App() {
-  return <Day27App />;
+  return <Day28App />;
 }
 
 export default App;

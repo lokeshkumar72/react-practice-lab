@@ -22,7 +22,7 @@ A day-wise collection of React concepts, examples, and practical coding exercise
 - [x] Day 25 - Authentication
 - [x] Day 26 - Reusable Components
 - [x] Day 27 - Custom Hooks
-- [ ] Day 28 - React Testing
+- [x] Day 28 - React Testing
 - [ ] Day 29 - Custom Project
 - [ ] Day 30 - React Interview Challenges
 
@@ -43,6 +43,7 @@ A day-wise collection of React concepts, examples, and practical coding exercise
 - [ ] Improve root README documentation
 - [ ] Add project demonstrations
 - [ ] Maintain consistent Git commits
+
 
 
 
