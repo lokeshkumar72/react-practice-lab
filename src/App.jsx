@@ -1,7 +1,7 @@
-﻿import Day28App from "./day28-react-testing/App";
+﻿import Day29App from "./day29-task-manager/App";
 
 function App() {
-  return <Day28App />;
+  return <Day29App />;
 }
 
 export default App;
