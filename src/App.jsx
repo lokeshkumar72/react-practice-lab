@@ -1,7 +1,7 @@
-﻿import Day29App from "./day29-task-manager/App";
+﻿import Day30App from "./day30-react-interview-challenges/App";
 
 function App() {
-  return <Day29App />;
+  return <Day30App />;
 }
 
 export default App;

@@ -24,7 +24,7 @@ A day-wise collection of React concepts, examples, and practical coding exercise
 - [x] Day 27 - Custom Hooks
 - [x] Day 28 - React Testing
 - [x] Day 29 - Custom Project
-- [ ] Day 30 - React Interview Challenges
+- [x] Day 30 - React Interview Challenges
 
 ## Practical Projects
 
